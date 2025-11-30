@@ -22,17 +22,17 @@ Alamlehtede nimekiri
 
 * **Home**  
   * veebilehe üldine tutvustus  
-* **Peamine**  
+* **UT**  
   * Moodle  
   * ÕIS2  
-  * [ut.ee](http://ut.ee) ja selle alamlehed (courses, cs)  
+  * Courses
 * **Suhtluskanalid**  
-  * zoom  
-  * teams  
-  * zulip  
-  * outlook
+  * Teams  
+  * Zoom  
+  * Zulip  
+  * Outlook
 * **Tööriistad**  
-  * Git+Github
+  * Git
   * IDE
   * Tehisarud
 
