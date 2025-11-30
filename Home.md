@@ -30,22 +30,13 @@ Alamlehtede nimekiri
   * zoom  
   * teams  
   * zulip  
+  * outlook
 * **Tööriistad**  
-  * git, github?  
-  * VsCode  
-  * Thonny  
-  * Claude  
-  * ChatGPT  
-  * CoPilot  
-* **Õppimine**  
-  * Kuidas õppida?  
-  * Kasulikud lingid tööriistadele  
-* **Muu**  
-  * panopto  
-  * Head baaris Tartus  
-  * Mida peale õppimise veel teha?
+  * Git+Github
+  * IDE
+  * Tehisarud
 
-**Tööplaan**
+**Tööplaan ja jaotus**
 
 | Vastutusala või funktsionaalsus | Tähtaeg või kuupäev  | Ajakulu | Vastutav rühmaliige |
 | ----- | ----- | ----- | ----- |
