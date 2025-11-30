@@ -1,4 +1,4 @@
-# Rühm “Viles”/“ÕIS22” \- Veebilehe plaan
+# Rühm “Viles”/“ÕIS2²” \- Veebilehe plaan
 
 Muutsime rühma nime “**Viles**” \-\> “**ÕIS2²**”. 
 Rühmaliikmed:
