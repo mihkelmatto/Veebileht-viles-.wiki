@@ -1,6 +1,6 @@
 # Rühm “Viles”/“ÕIS22” \- Veebilehe plaan
 
-Muutsime rühma nime “**Viles**” \-\> “**ÕIS22**”. 
+Muutsime rühma nime “**Viles**” \-\> “**ÕIS2²**”. 
 Rühmaliikmed:
 - Mihkel Matto
 - Martin Aavastik
