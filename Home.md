@@ -13,12 +13,7 @@ Meie idee on luua veebileht, mis aitab esimese (kui ka teise ja kolmanda) aasta 
 Plaan pole luua endas kõikesisaldavat ja mitmekümne lehekülje pikkust kasutusjuhendit, aga pigem midagi, mis annab kiirelt ja visuaalselt vastuse korduma kippuvatele muredele. Nt kuidas saan ma tundidesse registreeruda, kust näen enda hindeid, tähtaegu jne.Plaan on meie veebilehel kuvada infot peamiselt ÕIS2, Moodle, [courses.ut.ee](http://courses.ut.ee), [cs.ut.ee](http://cs.ut.ee) kohta, aga mainime ka suhtluskanaleid nagu Zoom, MS Teams ja Zulip. Lisaks kavatseme kirjutada ka TI kohta, kuidas ja mis TI kasutada ja kus selle kasutamine ei ole resultatiivne.  
 Samuti lingid nagu IT terminite sõnaraamatule ja muudele tööriistadele, mida IT tudengitel võib iga päeva koolitöös vaja minna. Lisaks muudele nipidele, kuidas paremini õppida ja programme mis aitavad näiteks märkmeid teha(Obsidian) või õppida mõisteid pähe Anki-ga.
 
-Alamlehtede ülesehitus
-
-* Lehe lühitutvustus  
-* Kuidas kasutada? Õpetused tähtsamate teemade kohta
-
-Alamlehtede nimekiri
+Lehtede nimekiri
 
 * **Home**  
   * veebilehe üldine tutvustus  
